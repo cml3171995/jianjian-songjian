@@ -6,13 +6,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>工程材料见证取样送检速查</title>
 <style>
-:root{--pri:#0e7c3a;--pri2:#e8f5ec;--bg:#f4f6f9;--card:#fff;--txt:#222;--sub:#667;--line:#e3e8ef;--warn:#c0392b}
+ :root{--pri:#005BAC;--pri2:#eaf3fb;--bg:#f4f6f9;--card:#fff;--txt:#222;--sub:#667;--line:#e3e8ef;--warn:#c0392b}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--txt);font-size:15px;padding-bottom:60px}
-.hdr{background:linear-gradient(135deg,#0e7c3a,#28a745);color:#fff;padding:18px 16px 14px}
+.hdr{background:linear-gradient(135deg,#003a72,#005BAC);color:#fff;padding:18px 16px 14px}
 .hdr h1{font-size:19px;font-weight:700}
 .hdr .src{font-size:11px;opacity:.9;margin-top:4px}
-.wrap{padding:12px}
+.wrap{padding:12px;max-width:900px;margin:0 auto}
 .search{display:flex;gap:8px;margin-bottom:10px}
 .search input{flex:1;border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;font-size:15px;background:#fff}
 .search input:focus{outline:none;border-color:var(--pri)}
@@ -58,7 +58,24 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;backgr
 .airow{display:flex;gap:8px;margin-bottom:8px;align-items:center}
 .airow span{font-size:12px;color:var(--sub);width:56px;flex:none}
 .airow input{flex:1;border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px}
-.aianswer{font-size:13.5px;line-height:1.8;white-space:pre-wrap;word-break:break-all;background:#f8fff9;border:1px solid #d5ecd9;border-radius:10px;padding:10px;margin-top:8px}
+.aianswer{font-size:13.5px;line-height:1.8;white-space:pre-wrap;word-break:break-all;background:#f0f6fc;border:1px solid #cdddf0;border-radius:10px;padding:10px;margin-top:8px}
+@media (min-width:820px){
+  body{font-size:16px}
+  .wrap{padding:20px 24px}
+  .hdr{padding:26px 32px 22px}
+  .hdr h1{font-size:24px}
+  .hdr .src{font-size:13px}
+  .search input{font-size:16px;padding:13px 14px}
+  .card h2{font-size:19px}
+  .ptable{font-size:15px}
+  .ptable th{padding:10px 12px}
+  .ptable td{padding:10px 12px}
+  .matitem{padding:16px 18px}
+  .matitem .mn{font-size:17px}
+  .matitem .ms{font-size:13px}
+  .bottomnav button{font-size:13px}
+  .bottomnav button .ic{font-size:21px}
+}
 @media print{.hdr,.search,.sel,.bottomnav,.hint,.fav{display:none}}
 </style>
 </head>
